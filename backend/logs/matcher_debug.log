@@ -56,3 +56,9 @@ CONTENT_SNIPPET:
     "justification": "Le candidat présente une expérience de développement web avec Angular, Spring Boot et Laravel. Il a également travaillé sur des projets personnels intéressants tels que un système de gestion de parking intelligent et un jeu d'aventure 3D en Unity. Cependant, son expérience professionnelle est limitée à un stage d'initiation et il manque une expérience réelle dans un environnement professionnel. Les compétences techniques sont bien établies mais les compétences comportementales ne sont pas suffisamment développées."
 }
 
+--- 2026-01-05T23:12:55.177214 UTC FINAL EXCEPTION ---
+Traceback (most recent call last):
+  File "C:\Users\pc\Documents\SmartLearningDAO\SmartLearningDAO\Smart_Hire_VF1\Smart_Hire_VF1\backend\matching.py", line 66, in get_score
+    raise ValueError('Réponse vide de l\'API GenAI')
+ValueError: Réponse vide de l'API GenAI
+
