@@ -9,8 +9,10 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 
-# Charger les variables d'environnement depuis le fichier .env
-load_dotenv()
+# Charger les variables d'environnement depuis le fichier .env situé dans le dossier backend
+# (load_dotenv() sans chemin peut ne pas trouver backend/.env si l'app est lancée depuis le repo racine)
+env_path = Path(__file__).resolve().parent / ".env"
+load_dotenv(dotenv_path=env_path)
 
 # ====================================================================
 # 🔐 CONFIGURATION SÉCURISÉE VIA VARIABLES D'ENVIRONNEMENT
